@@ -2,5 +2,5 @@ Cod 1 v 1
 cod 2 v 1
 cod 3 v 2
 cod 4 v 2
-cod 5 v 3
-cod 6 v 3
+this cod 1 in vA1
+this cod 2 in vA1
